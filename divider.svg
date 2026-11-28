@@ -1,0 +1,18 @@
+<svg width="800" height="12" viewBox="0 0 800 12" xmlns="http://w3.org">
+  <defs>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="25%" stop-color="#ff0055">
+        <animate attributeName="stop-color" values="#ff0055;#00f2fe;#a855f7;#ff0055" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#00f2fe">
+        <animate attributeName="stop-color" values="#00f2fe;#a855f7;#ff0055;#00f2fe" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="75%" stop-color="#a855f7">
+        <animate attributeName="stop-color" values="#a855f7;#ff0055;#00f2fe;#a855f7" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="4" width="800" height="4" rx="2" fill="url(#lineGrad)" />
+</svg>
