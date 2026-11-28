@@ -78,6 +78,7 @@
 </div>
 
 <div align="center">
-  <img src="https://githubusercontent.com" alt="Snake animation" width="100%" />
+  <img src="https://github.com" alt="Snake animation" width="100%" />
 </div>
+
 
