@@ -1,84 +1,76 @@
 <div align="center">
-
-```text
-╔══════════════════════════════════════════════════════════════════════════╗
-║                                                                          ║
-║      █████╗ ███╗   ██╗ ██████╗ ███████╗██╗     ██╗ ██████╗               ║
-║     ██╔══██╗████╗  ██║██╔════╝ ██╔════╝██║     ██║██╔════╝               ║
-║     ███████║██╔██╗ ██║██║  ███╗█████╗  ██║     ██║██║                    ║
-║     ██╔══██║██║╚██╗██║██║   ██║██╔══╝  ██║     ██║██║                    ║
-║     ██║  ██║██║ ╚████║╚██████╔╝███████╗███████╗██║╚██████╗               ║
-║     ╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚══════╝╚══════╝╚═╝ ╚═════╝               ║
-║                                                                          ║
-║          ⚡ T H E   O R I G I N   L A B S   //   S Y S T E M ⚡          ║
-╚══════════════════════════════════════════════════════════════════════════╝
-```
-
-**▓▒░ `DISCORD BOTS` ░▒▓ `WINDOWS & MOBILE APPS` ░▒▓ `2D / 3D WEB` ░▒▓**
-
-<br />
-
-<a href="https://theoriginlabs.online"><kbd> 🌐 ORIGIN LABS </kbd></a>
-&nbsp;◈&nbsp;
-<a href="https://discord.com"><kbd> 💬 DISCORD DM </kbd></a>
-&nbsp;◈&nbsp;
-<a href="https://instagram.com"><kbd> 📸 @ANGELICC.FR </kbd></a>
-
+  <img src="https://github.com" alt="Angelic Banner" width="100%" />
 </div>
 
 <br />
 
-### ◉ `01 // SYSTEM_INFO.JSON`
+<img align="right" alt="3D Developer Animation" width="340" src="https://githubusercontent.com" />
 
-```json
-{
-  "developer": "Angelic",
-  "studio": "The Origin Labs",
-  "status": "Building scalable bots, cross-platform apps & 3D worlds",
-  "specialties": [
-    "Discord Bots & Real-Time Automation",
-    "Windows Desktop & iOS/Android Mobile Apps",
-    "Interactive 2D/3D WebGL Experiences & Full-Stack Backends"
-  ],
-  "availability": "Open for custom builds & collaborations"
-}
-```
+### ⚡ About Me
+I'm **Angelic**, a full-stack and cross-platform developer at **[The Origin Labs](https://theoriginlabs.online)**. I architect everything from lightweight 2D/3D static sites to complex full-stack backends, automated Discord ecosystems, and native Windows & mobile apps.
+
+![Profile Views](https://komarev.com)
+
+- 🤖 **Discord Ecosystems:** Custom bots, slash commands, economy engines & real-time APIs
+- 📱 **Cross-Platform Apps:** Native and hybrid builds for **Windows, Android & iOS**
+- 🌐 **2D & 3D Web Worlds:** Interactive WebGL/Three.js scenes, static pages & full-stack apps
+- 💬 **Direct Contact:** Reach out on **[Discord](https://discord.com)** or **[Instagram](https://instagram.com)**
+
+<br clear="right" />
 
 ---
 
-### ◉ `02 // ARSENAL & MODULES`
-
-```text
-┌─────────────────────────┬──────────────────────────────────────────────────────┐
-│ ⚡ CORE LANGUAGES       │ JavaScript • TypeScript • Python • C# • C++ • Dart   │
-├─────────────────────────┼──────────────────────────────────────────────────────┤
-│ 🌐 2D / 3D WEB & UI     │ React • Next.js • Three.js • WebGL • Tailwind • Vite │
-├─────────────────────────┼──────────────────────────────────────────────────────┤
-│ 🤖 DISCORD & BACKEND    │ Discord.js • Node.js • Express • FastAPI • WebSockets│
-├─────────────────────────┼──────────────────────────────────────────────────────┤
-│ 📱 WINDOWS & MOBILE     │ Electron • Tauri • .NET • Flutter • React Native     │
-├─────────────────────────┼──────────────────────────────────────────────────────┤
-│ 🗄️ DATA & DEVOPS        │ MongoDB • PostgreSQL • SQLite • Firebase • Docker    │
-└─────────────────────────┴──────────────────────────────────────────────────────┘
-```
+### 🌐 Connect With Me
+<p align="left">
+  <a href="https://theoriginlabs.online">
+    <img src="https://shields.io" alt="Origin Labs" />
+  </a>
+  <a href="https://discord.com">
+    <img src="https://shields.io" alt="Discord" />
+  </a>
+  <a href="https://instagram.com">
+    <img src="https://shields.io" alt="Instagram" />
+  </a>
+</p>
 
 ---
 
-### ◉ `03 // ACTIVE_MISSIONS`
+### 🛠️ Custom Tech Arsenal
 
-> [!NOTE]
-> * 🔭 **Currently Engineering:** Next-gen Discord automation tools & interactive 3D web interfaces at **[The Origin Labs](https://theoriginlabs.online)**
-> * 🤝 **Collaborating On:** Cross-platform desktop/mobile utilities and high-performance web apps
-> * ⚡ **Fun Fact:** Turning raw coffee and shaders into functional software
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">🌐 2D / 3D Web &amp; UI</h4>
+      <p align="center">
+        <img src="https://skillicons.dev" alt="Web Stack" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">🤖 Discord Bots &amp; Backend</h4>
+      <p align="center">
+        <img src="https://skillicons.dev" alt="Backend Stack" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">📱 Windows &amp; Mobile Apps</h4>
+      <p align="center">
+        <img src="https://skillicons.dev" alt="App Stack" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">🗄️ Databases &amp; DevOps</h4>
+      <p align="center">
+        <img src="https://skillicons.dev" alt="Database Stack" />
+      </p>
+    </td>
+  </tr>
+</table>
 
+---
+
+### 🐍 Contribution Activity
 <div align="center">
-
-`≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡[ END OF TRANSMISSION ]≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡`
-
+  <img src="https://github.com" alt="Contribution Snake" width="100%" />
 </div>
-
-<div align="center">
-  <img src="https://github.com" alt="Snake animation" width="100%" />
-</div>
-
-
