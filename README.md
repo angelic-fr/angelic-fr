@@ -76,4 +76,8 @@
 `≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡[ END OF TRANSMISSION ]≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡`
 
 </div>
- ![Snake animation](https://githubusercontent.com)
+
+<div align="center">
+  <img src="https://githubusercontent.com" alt="Snake animation" width="100%" />
+</div>
+
