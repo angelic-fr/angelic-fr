@@ -1,30 +1,36 @@
-### Hey, I'm Angelic 👋
+<div align="center">
+  <img src="./header.svg" alt="Angelic Header" width="100%" />
+  <br /><br />
+  <a href="https://theoriginlabs.online"><img src="./btn-web.svg" alt="Website" /></a>
+  &nbsp;
+  <a href="https://discord.com"><img src="./btn-discord.svg" alt="Discord" /></a>
+  &nbsp;
+  <a href="https://instagram.com"><img src="./btn-ig.svg" alt="Instagram" /></a>
+</div>
 
-Full-stack & cross-platform developer building **Discord bots, Windows & mobile apps, and interactive 2D/3D web experiences**—from lightweight static sites to full-scale backend systems.
+<br />
 
----
+### ⚡ About Me
+Full-stack & cross-platform developer crafting **Discord bots, Windows & mobile applications, and interactive 2D/3D web experiences**—ranging from fast static sites to scalable backend architectures.
 
-#### 🚀 What I Build
-* 🤖 **Discord Bots & Automation:** Custom moderation, economy, utility, and API-integrated bots built for scale.
-* 📱 **Cross-Platform Apps:** Native and hybrid applications for **Windows** and **Mobile** (Android & iOS).
-* 🌐 **2D & 3D Web Experiences:** High-performance static sites, interactive 3D web apps, and full-stack platforms with custom backends.
+* 🤖 **Discord Ecosystems:** Moderation, economy, automation, and real-time API-integrated bots.
+* 💻 **Desktop & Mobile Apps:** Native and cross-platform builds for **Windows, Android, and iOS**.
+* 🌐 **2D & 3D Web Engineering:** Interactive WebGL/Three.js worlds, static sites, and full-stack platforms.
 
----
+<div align="center">
+  <img src="./divider.svg" alt="RGB Divider" width="100%" />
+</div>
 
-#### 🛠️ Tech Stack
+### 🛠️ Tech Arsenal
 
-| Category | Technologies |
+| Domain | Stack & Tools |
 | :--- | :--- |
-| **Languages** | `JavaScript` `TypeScript` `Python` `C#` `C++` `Dart` `HTML5` `CSS3` |
-| **Web & 2D/3D** | `React` `Next.js` `Three.js` `WebGL` `Tailwind CSS` `Vite` |
-| **Bots & Backend** | `Discord.js` `Node.js` `Express` `FastAPI` `REST APIs` `WebSockets` |
-| **Windows & Mobile** | `Electron` `Tauri` `.NET` `Flutter` `React Native` |
-| **Databases & Tools** | `MongoDB` `PostgreSQL` `SQLite` `Firebase` `Git` `Docker` |
+| **Core Languages** | `JavaScript` `TypeScript` `Python` `C#` `C++` `Dart` `HTML5` `CSS3` |
+| **Web & 2D/3D Graphics** | `React` `Next.js` `Three.js` `WebGL` `Tailwind CSS` `Vite` |
+| **Discord Bots & Backend** | `Discord.js` `Node.js` `Express` `FastAPI` `REST APIs` `WebSockets` |
+| **Windows & Mobile Apps** | `Electron` `Tauri` `.NET` `Flutter` `React Native` |
+| **Databases & DevOps** | `MongoDB` `PostgreSQL` `SQLite` `Firebase` `Git` `Docker` |
 
----
-
-#### 📫 Connect With Me
-* 🌐 **Website:** [theoriginlabs.online](https://theoriginlabs.online)
-* 💬 **Discord:** [Message Me on Discord](https://discord.com)
-* 📸 **Instagram:** [@angelicc.fr](https://instagram.com)
-
+<div align="center">
+  <img src="./divider.svg" alt="RGB Divider" width="100%" />
+</div>
