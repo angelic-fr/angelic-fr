@@ -13,51 +13,13 @@ Full-stack & cross-platform developer building **Discord bots, Windows & mobile 
 
 #### 🛠️ Tech Stack
 
-**Languages**
-![JavaScript](https://shields.io)
-![TypeScript](https://shields.io)
-![Python](https://shields.io)
-![C#](https://shields.io)
-![C++](https://shields.io)
-![Dart](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-
-**Web & 2D/3D Graphics**
-![React](https://shields.io)
-![Next.js](https://shields.io)
-![Three.js](https://shields.io)
-![WebGL](https://shields.io)
-![Tailwind CSS](https://shields.io)
-![Vite](https://shields.io)
-
-**Discord Bots & Backend**
-![Discord.js](https://shields.io)
-![Node.js](https://shields.io)
-![Express](https://shields.io)
-![FastAPI](https://shields.io)
-![REST API](https://shields.io)
-![WebSockets](https://shields.io)
-
-**Windows & Mobile Apps**
-![Electron](https://shields.io)
-![Tauri](https://shields.io)
-![.NET](https://shields.io)
-![Flutter](https://shields.io)
-![React Native](https://shields.io)
-
-**Databases & Tools**
-![MongoDB](https://shields.io)
-![PostgreSQL](https://shields.io)
-![SQLite](https://shields.io)
-![Firebase](https://shields.io)
-![Git](https://shields.io)
-![Docker](https://shields.io)
-
----
-
-#### 📊 GitHub Overview
-![Angelic's GitHub Stats](https://vercel.app)
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | `JavaScript` `TypeScript` `Python` `C#` `C++` `Dart` `HTML5` `CSS3` |
+| **Web & 2D/3D** | `React` `Next.js` `Three.js` `WebGL` `Tailwind CSS` `Vite` |
+| **Bots & Backend** | `Discord.js` `Node.js` `Express` `FastAPI` `REST APIs` `WebSockets` |
+| **Windows & Mobile** | `Electron` `Tauri` `.NET` `Flutter` `React Native` |
+| **Databases & Tools** | `MongoDB` `PostgreSQL` `SQLite` `Firebase` `Git` `Docker` |
 
 ---
 
@@ -65,3 +27,4 @@ Full-stack & cross-platform developer building **Discord bots, Windows & mobile 
 * 🌐 **Website:** [theoriginlabs.online](https://theoriginlabs.online)
 * 💬 **Discord:** [Message Me on Discord](https://discord.com)
 * 📸 **Instagram:** [@angelicc.fr](https://instagram.com)
+
