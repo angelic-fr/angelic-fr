@@ -1,0 +1,42 @@
+<svg width="850" height="190" viewBox="0 0 850 190" xmlns="http://w3.org">
+  <defs>
+    <linearGradient id="cyberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe">
+        <animate attributeName="stop-color" values="#00f2fe;#7b2cbf;#ff007f;#00f2fe" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#7b2cbf">
+        <animate attributeName="stop-color" values="#7b2cbf;#ff007f;#00f2fe;#7b2cbf" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#ff007f">
+        <animate attributeName="stop-color" values="#ff007f;#00f2fe;#7b2cbf;#ff007f" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <clipPath id="typeClip">
+      <rect x="45" y="112" width="0" height="32">
+        <animate attributeName="width" values="0;760;760;0" keyTimes="0;0.45;0.85;1" dur="5.5s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <!-- Main Dark Card -->
+  <rect x="4" y="4" width="842" height="182" rx="16" fill="#0d1117" stroke="url(#cyberGrad)" stroke-width="3" />
+
+  <!-- Top Terminal Dots & Live Status -->
+  <circle cx="32" cy="28" r="6" fill="#ff5f56" />
+  <circle cx="52" cy="28" r="6" fill="#ffbd2e" />
+  <circle cx="72" cy="28" r="6" fill="#27c93f" />
+  <text x="815" y="32" text-anchor="end" fill="#8b949e" font-family="monospace" font-size="13">ORIGIN_LABS // ONLINE</text>
+
+  <!-- Main Title -->
+  <text x="45" y="88" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="800" letter-spacing="1">
+    Hi 👋, I'm Angelic
+  </text>
+
+  <!-- Animated Typing Subtitle -->
+  <g clip-path="url(#typeClip)">
+    <text x="45" y="134" fill="url(#cyberGrad)" font-family="monospace" font-size="19" font-weight="700">
+      &gt; Building Discord Bots • Windows/Mobile Apps • 2D &amp; 3D Web
+    </text>
+  </g>
+</svg>
